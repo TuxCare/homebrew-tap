@@ -6,29 +6,29 @@
 class Tuxcarectl < Formula
   desc "Supply-chain gate for your dependencies, as a single static binary"
   homepage "https://pulse.tuxcare.cloud"
-  version "0.1.120"
+  version "0.1.121"
   # The TuxCare License Agreement has no SPDX identifier; brew's symbol for that.
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://repo.tuxcare.cloud/get/v0.1.120/tuxcarectl-darwin-arm64"
-      sha256 "e8b9e183b23137f7fe137cdba56cb3bae33cd3015504b5823bff8728fd592c1f"
+      url "https://repo.tuxcare.cloud/get/v0.1.121/tuxcarectl-darwin-arm64"
+      sha256 "710d7dd780ea2bbd7aff0124665e727763b1c1a2806ff0c21d13983731083f29"
     end
     on_intel do
-      url "https://repo.tuxcare.cloud/get/v0.1.120/tuxcarectl-darwin-amd64"
-      sha256 "d63cfbab10249c20481458e993175477190e5858b757333ed18f8493ee1c8163"
+      url "https://repo.tuxcare.cloud/get/v0.1.121/tuxcarectl-darwin-amd64"
+      sha256 "b6dbfc336fb28d5c5a19a1c22aba9186eb88da3aed72ed67d823f65ba8ad8ab0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://repo.tuxcare.cloud/get/v0.1.120/tuxcarectl-linux-arm64"
-      sha256 "104ba1ff6acdcb96b644b88f65260eed4b548175f6916ba71e80e31f4521a1a2"
+      url "https://repo.tuxcare.cloud/get/v0.1.121/tuxcarectl-linux-arm64"
+      sha256 "c03d391a28566d1066413d31c480e716cd63374a71413fea4de59500f5f0de45"
     end
     on_intel do
-      url "https://repo.tuxcare.cloud/get/v0.1.120/tuxcarectl-linux-amd64"
-      sha256 "1f44984678ab3b65ef7f8ca0f02c96f7c67b24c81ca5d4099009b8854cdd334d"
+      url "https://repo.tuxcare.cloud/get/v0.1.121/tuxcarectl-linux-amd64"
+      sha256 "ea9afee464b9bccaeb968cd93d4ee8d85039b077984b3efd06e6fa3d1beaaff9"
     end
   end
 
